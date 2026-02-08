@@ -1,6 +1,7 @@
 We are in the process of copying from the qt5_by_example wiki, and will update for pyqt which is compatible with qt5 qt6 and pyside.
 
 see 
+* [[Application Purpose]]
 * [[Compatible Qt]]
 * [[Application Status]]
 
