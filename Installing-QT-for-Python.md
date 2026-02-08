@@ -1,3 +1,7 @@
+This is what we used to know stand by for revision
+============== old version follows ================
+
+
 Actually we do not know much about installing qt5 but we do know how we
 got qt5 on our systems. 
 
