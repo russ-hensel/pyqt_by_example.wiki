@@ -61,7 +61,7 @@ Code Based On Books ---------
 * [[Fitz Book]] many tabs in app, document ion wip
 
 Hows This App Works Internals ---------  
-* [[QT5_By_Example Design]]
+* [[Pyqt_By_Example Design]]
 * [[Design of TabBase]]
 * [[Code Like Real Python]] 
 * [[Code Descended from TabReBase]]  
