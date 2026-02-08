@@ -60,6 +60,7 @@ In the application there is a set of tabs for you to open.  Each tab has some th
 # Hows This App Works Internals  
 * [[Pyqt_By_Example Design]]
 * [[Design of TabBase]]
+* [[Tab Framework Code]]
 * [[Code Like Real Python]] 
 * [[Code Descended from TabReBase]]  
 * [[Code Descended from TabBase]]  
