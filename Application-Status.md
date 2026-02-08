@@ -1,23 +1,21 @@
-drop for [[Status]]
+This application has two major components: the code and the book ( this wiki )  The status of the two are a bit seperate,
 
-The book is more or less this wiki, the app is the code part of the book, so the app/book/wiki are all parts of 1 big thing.
+# The code
 
-Status: -- not quite this yet ---
-
-There is lots of code, I think it all runs, but there are lots of flaws/unfinished parts.
+There is lots of code, I think it runs fairly smothly, but there are lots of flaws/unfinished parts.
 
 * Running, 
 * Infested with dead but harmless code.
 * Repo may be incomplete -- contact author if anything found missing
 * There are on the order of 40 tabs, but coverage of qt is still very incomplete.  Qt is big.
+* Code comments ( which you are supposed to read ) are in fair to good shape.
 
+# The wiki/book
+ 
+* This is documentation, and documentation almost always lags
+* We are moving from the QT5 app to this new compatible qt5/6 app and changes are incomplete.
+* The app is intended to link automatically to pages in the wiki, many tabs will link to the QT5 version until the code is updated.
+* Screen shots are a mess, in any case to see what the app looks like: run it.  We will have a few screenshots for an introduction to the app.
 
-
-*To install you really need a Python IDE and some familiarity with conda, pip, or uv.
-*Links to the wiki are incomplete and the text needs lots of work.
-*We have over 30 tabs, but full coverage of qt requires a lot more.
-*The search engine and sample db seem to be in good running shape.
-*There is lots of dead code hanging around, it should be easy to avoid.
-*Code comments ( which you are supposed to read ) are in fair to good shape.
-*The developers are a bit distracted ( 2025, Dec ) so the pace now is slow.
+ 
 
