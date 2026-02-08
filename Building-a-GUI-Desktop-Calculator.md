@@ -25,10 +25,10 @@ own base tab widget instead of a main window so we can have all the code in one 
 files and applications.  For best results we recommend that you do read the material on the Real Python Site.
 
 See the code in your IDE or 
-qt5_by_example/tabs/real_python/tab_q_real_python_1.py at main · russ-hensel/qt5_by_example
-https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/real_python/tab_q_real_python_1.py
+pyqt_by_example/tabs/real_python/tab_q_real_python_1.py at main · russ-hensel/pyqt_by_example
+https://github.com/russ-hensel/pyqt_by_example/blob/main/tabs/real_python/tab_q_real_python_1.py
 
 ## ScreenShot
 ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough -- running the application is the best way to see the screen )
 
-<img src="https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png" width="50%"  >
+<img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/wat-inspector.png" width="50%"  >
