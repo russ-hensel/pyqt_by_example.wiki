@@ -13,7 +13,7 @@
 A pushbutton or QPushButton is a more or less rectangular area on a GUI that typically:
 
 * has a label like "Push Me" 
-* causes something to happen when pushed -- like the application get smaller on the screen 
+* causes something to happen when pushed -- like the application gets smaller on the screen 
 * visually seems to push down when clicked and pop back up again when released. 
 
 It is a lot like a QLineEdit, but that widget is normally for single line text edit, or QLable which is normally for
@@ -41,7 +41,7 @@ Different widget may have different appearance and action states, depending on t
 
 The code for the tab is: pyqt_by_example/tabs/basic_widgets/tab_q_push_button.py at main · russ-hensel/pyqt_by_example
 https://github.com/russ-hensel/pyqt_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
- but is better viewed in your own IDE.  Also NOTE: this code is our reference for how a tab should be written and is
+ but is better viewed in your own IDE.  Also NOTE: this code is our reference for how a tab code should be written and is
 documented by comments in the code, both the framework and the code relevant to the widgets of interest.  The framework code
 is not documented as well in other tabs.  See [[Tab Framework Code]]
 
