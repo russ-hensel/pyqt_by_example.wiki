@@ -1,4 +1,4 @@
-drop for [[Status]]
+drop for [[Application Status]]
 
 The book is more or less this wiki, the app is the code part of the book, so the app/book/wiki are all parts of 1 big thing.
 
