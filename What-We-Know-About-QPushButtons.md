@@ -8,8 +8,6 @@
 
 </details>
 
-
-
 ## Introduction
 
 A pushbutton or QPushButton is a more or less rectangular area on a GUI that typically:
@@ -41,10 +39,10 @@ Others are related to user actions the widget can detect and act on
 
 Different widget may have different appearance and action states, depending on their intended use.
 
-The code for the tab is: qt5_by_example/tabs/basic_widgets/tab_q_push_button.py at main · russ-hensel/qt5_by_example
-https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
+The code for the tab is: pyqt_by_example/tabs/basic_widgets/tab_q_push_button.py at main · russ-hensel/pyqt_by_example
+https://github.com/russ-hensel/pyqt_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
  but is better viewed in your own IDE.  Also NOTE: this code is our reference for how a tab should be written and is
-documented by comments in the code, both the framework and the code relavant to the widges of interest.  The framework code
+documented by comments in the code, both the framework and the code relevant to the widgets of interest.  The framework code
 is not documented as well in other tabs.  See [[Tab Framework Code]]
 
 ## Interactions
@@ -66,7 +64,6 @@ Suppose you are an experienced Python QT5 developer.  I need help with a QT5 wid
 I would like to modify the widget so that ..( the background color is red )...  Can you give me the code that will do that, please
 include a version that makes the change at create time, and another that makes the modification after the
 widget is created.  Please include error checking code, if applicable.
-
  
 ## Screenshot 
 ( May be a bit out of date, these are a pain to keep up.  We will not include for other tabs, just run the application )
