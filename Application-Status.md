@@ -13,8 +13,8 @@ There is lots of code, I think it runs fairly smothly, but there are lots of fla
 # The wiki/book
  
 * This is documentation, and documentation almost always lags
-* We are moving from the QT5 app to this new compatible qt5/6 app and changes are incomplete.
-* The app is intended to link automatically to pages in the wiki, many tabs will link to the QT5 version until the code is updated.
+* We are moving from the QT5 app to this new compatible qt5/6 app and changes are near complete.
+* The app is intended to link automatically to pages in the wiki, some tabs might link to the QT5 version until the code is updated.
 * Screen shots are a mess, in any case to see what the app looks like: run it.  We will have a few screenshots for an introduction to the app.
 
  
