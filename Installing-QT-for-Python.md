@@ -4,11 +4,15 @@ Our requirements.txt is just text, do not use to install.  In fact you are not i
     * Get the code from the repo ( a zip is easy, unzip and move to where you want )
     * Use UV to install Python ( 3.12 is nice and plays well with Spyder )
     * With UV create a venv -- this can be in a special location or inside the project
-    * With UV Install Spyder in the venv.
+    * With UV Install Spyder in the venv. ( or use a different IDE )
+    * Look in requirements.txt and install the rest of the dependencies
+    * Open Spyder in the venv.
+    * With Spyder open the pyqt_by_example project.
+    * Run main.py
 
 
 
-This is what we used to know stand by for revision
+This is what we used to know when we used anaconda:
 
 
 ============== old version follows ================
