@@ -16,7 +16,7 @@ to cover what we have learned from writing QT applications and doing a bit of re
 
 If you know something about QT and would like to contribute we are very open to that.
 
-This app is about code compatible with bot QT5 ( which is nearing end of life ) and  QT6 ( more or less the current version ) and should also work with Pyside.   
+This app is about code compatible with both QT5 ( which is nearing end of life ) and  QT6 ( more or less the current version ) and should also work with Pyside.   
 
 # Introduction  
 * [[Who This Book is For]]
