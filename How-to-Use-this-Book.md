@@ -1,12 +1,12 @@
 Much of the structure of the book is meant to be a reference on how
-to use each type of widget.  It goes one widget at a time.
-So it is not, in general, a tutorial.
+to use each type of widget.  It sometimes goes one widget at a time, other times related widgets may be on one tab.
+Some parts are tutorial like, but it is not, in general, a tutorial.
 
 But we start with a very brief tutorial which encompasses a series
 of widgets, because you cannot really have an interface with just
 one widget, it takes a village.
 
-Before you can really begin you need to set yourself up:
+Before you can really begin you need to set yourself up (this supplement our install instructions ):
 
 Get a good IDE to work in, Idle can do it but a more advanced one is probably better.
 We used Spyder from Anaconda and recommend it.  That is the IDE we will refer to but
@@ -40,7 +40,7 @@ So Install:
 With the environment in place open main.py and run it.
 You should see a window like this:
 
-if not ... >>search debugging qt5_by_example
+if not ... >>search debugging pyqt_by_example
 
 So what is the big IDEA here?
     The examples can be selected by using key words.  The words include generic words like button
@@ -65,8 +65,7 @@ Many interactions result in output to the text area at the bottom of the tab and
 output to your console.
 
 Standard buttons ( not part of the examples, but standard example interface/infrastructure ) include
-
-
+... a couple have been added, tbw 
 mutate 
 
 inspect
