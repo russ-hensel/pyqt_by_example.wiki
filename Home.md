@@ -41,7 +41,7 @@ In the application there is a set of tabs for you to open.  Each tab has some th
 * [[Widget Reference]] a whole set of pages for the basic widgets like buttons.... and layouts
  
 ## Useful widgets for DB access  
-    * [[SQL with QT]]: a few pages for Databases with the QT SQL APIs
+* [[SQL with QT]]: a few pages for Databases with the QT SQL APIs
 
 ## Other Code of Interest 
 * [[Other Code of Interest ]] tabs below will be moved in time to this topic 
