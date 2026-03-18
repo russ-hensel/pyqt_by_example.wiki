@@ -1,11 +1,16 @@
 Our requirements.txt is just text, do not use to install.  In fact you are not intended to install, but to download and run from an IDE.  We like Spyder ( one reason is that we have nice outlining features in Spyder that so far do not work in any IDE we know of ).  We assume you can program in Python so the directions here are just an outline.  (We have not done this on window or mac, so what follows is based on Linux )
 * Assuming you are starting from scratch
     * Install UV, it is pretty much one curl command : https://docs.astral.sh/uv/getting-started/installation/
+    * update uv: `uv self update`
     * Get the code from the repo ( a zip is easy, unzip and move to where you want )
     * Use UV to install Python ( 3.12 is nice and plays well with Spyder ): `uv python install 3.12`
-    * With UV create a venv -- this can be in a special location or inside the project
-    * With UV Install Spyder in the venv. ( or use a different IDE )
-    * Look in requirements.txt and install the rest of the dependencies
+    * With UV create a venv inside the project:
+        * cd pyqt_by_example
+        * uv venv
+    * activate the venv:
+        * source .venv/bin/activate
+    * With UV Install Spyder in the venv. ( or use a different IDE ) `uv pip install spyder`
+    * Look in requirements.txt and install the rest of the dependencies [FIXME: automatically install, perhaps in requirements.toml]
     * Open Spyder in the venv.
     * With Spyder open the pyqt_by_example project.
     * Run main.py
