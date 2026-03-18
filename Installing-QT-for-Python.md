@@ -5,15 +5,15 @@ Our requirements.txt is just text, do not use to install.  In fact you are not i
     * Get the code from the repo ( a zip is easy, unzip and move to where you want )
     * Use UV to install Python ( 3.12 is nice and plays well with Spyder ): `uv python install 3.12`
     * With UV create a venv inside the project:
-        * cd pyqt_by_example
-        * uv venv
+        * `cd pyqt_by_example`
+        * `uv venv`
     * activate the venv:
-        * source .venv/bin/activate
+        * `source .venv/bin/activate`
     * With UV Install Spyder in the venv. ( or use a different IDE ) `uv pip install spyder`
     * Look in requirements.txt and install the rest of the dependencies [FIXME: automatically install, perhaps in requirements.toml]
     * Open Spyder in the venv.
     * With Spyder open the pyqt_by_example project.
-    * Run main.py
+    * Run `main.py`
 
 
 
