@@ -14,7 +14,7 @@
 
 A **QComboBox** is a drop-down list box (also known as a combo box or DDL) used in GUI applications to let the user select one item from a list. Combo boxes may also support editing, allowing users to type in values that are not in the list.
 
-There are two general types one uses strings to populate the QComboBox, the other uses a Model.  This documentation is for a QComboBox driven by a model. ( for the type based on strings see [[]]
+There are two general types one uses strings to populate the QComboBox, the other uses a Model.  This documentation is for a QComboBox driven by a model. ( for the type based on strings see [[What We Know About QComboBox with Strings]]
 
  
 This tab demonstrates and documents the use of the `QComboBox` widget in a QTPY application. One boxes is used and controlled by several methods that mutates its appearance and behavior.
