@@ -1,10 +1,10 @@
 The tabs are all built on top of a management framework that supports the tabs.  You are not expected to learn/understand this framework and it is not documented too well.  Feel free to dig in if you wish it is all in the repo.  But a more important thing is to know which code to look at and which to skip.
 
-All the code in the exercises for one tab is in one module, file for each tab.  We have pulled as much of the framework back into the parent class, but there is still quite a bit in the children  
+All the code in the exercise for one tab is in one module, a single file for each tab.  We have pulled as much of the framework back into the parent class, but there is still quite a bit in the children.
 
 At the top of the file is some metadata that controls the selection and behavior of the tab
 
-( for good example code see  button code )  This metadata is used to construct the key words lookup as well as other aspects of the code.
+( for good example code see  push button code )  This metadata is used to construct the key words lookup as well as other aspects of the code.
 
 Typically the code has the following sections.methods ( and optionally more )
 
@@ -48,7 +48,7 @@ from PyQt5.QtCore import (QDate,
                           QTimer)
 .........
 </pre>
-More imports than are needed.
+More imports than are needed -- we will use pycln to improve this in the future.
 
  
 <pre>
