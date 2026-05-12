@@ -40,3 +40,61 @@ main_layout.addLayout(row2)
 main_layout.addLayout(row3)
 
 </pre>
+
+We would refactor the code to:
+<pre>
+ 
+
+# ---- Main layout
+main_layout = QVBoxLayout()
+main_layout.setSpacing(12)
+main_layout.setContentsMargins(20, 20, 20, 20)
+self.setLayout(main_layout)
+
+# --- Row 1 ---
+row_layout = QHBoxLayout()
+main_layout.addLayout(row_layout)
+
+widget       = QPushButton("Button 1")
+self.button1 = widget
+widget.clicked.connect( self.on_button1_clicked )
+row_layout.addWidget( widget )
+
+widget        = QLabel("Label 1")
+self.label1   = widget
+widget.setAlignment(Qt.AlignmentFlag.AlignVCenter | Qt.AlignmentFlag.AlignLeft)
+row_layout.addWidget( widget )
+
+# --- Row 2 ---
+row_layout = QHBoxLayout()
+main_layout.addLayout(row_layout)
+
+widget       = QPushButton("Button 2")
+self.button2 = widget
+widget.clicked.connect( self.on_button2_clicked )
+row_layout.addWidget( widget )
+
+widget        = QLabel("Label 2")
+self.label2   = widget
+widget.setAlignment(Qt.AlignmentFlag.AlignVCenter | Qt.AlignmentFlag.AlignLeft)
+row_layout.addWidget( widget )
+
+# --- Row 3 ---
+row_layout = QHBoxLayout()
+main_layout.addLayout(row_layout)
+
+widget       = QPushButton("Button 3")
+self.button1 = widget
+widget.clicked.connect( self.on_button3_clicked )
+row_layout.addWidget( widget )
+
+widget        = QLabel("Label 3")
+self.label3   = widget
+widget.setAlignment(Qt.AlignmentFlag.AlignVCenter | Qt.AlignmentFlag.AlignLeft)
+row_layout.addWidget( widget )
+
+</pre>
+
+So how is this different:
+* Larger elements are created first, layout before the widgets place in them.
+
