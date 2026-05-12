@@ -42,8 +42,21 @@ import global_object
 something   = global_object.MY_OBJECT.some_value_or_method
 </pre>
 
+What you may find in actual use.
 * AppGlobal in app_global.py ......
 * global_vars.py is just a module with "constants" values may be monkey patched in.  Once set they are expected to be treated as constants
+
+
+Global variables are typically set up when the application begins and never changed.  As much as pratical they are set by the main module of the application.
+
+Some thing that are typically made global.
+
+* parametes
+* the gui and its methods
+* the central controler for the application
+* access to system tools like a text editor 
+* logging tools
+* db access
 
 
 
