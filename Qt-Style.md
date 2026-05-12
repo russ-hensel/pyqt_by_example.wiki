@@ -2,7 +2,7 @@
 We do not use designer, composer or other layout languages, just Qt in Python.  So there is just one language to know: Python.  Others may prefer to use additional tools, but they are not used in this app ( at least so far ).
 
 # QT Version
-We us a library call qtpy which is a compatibility layere that lets the underlying Qt code be Qt5, or Qt6 or Pyside.....
+We us a library call qtpy which is a compatibility layer that lets the underlying Qt code be Qt5, or Qt6 or Pyside.....
  
 # Chat
 The style of QT programming here seems to differ quite a bit from what I get from a Chat Bot.  I assume this is modeled on most code that it has read.
@@ -97,10 +97,27 @@ row_layout.addWidget( widget )
 </pre>
 
 So how is this different:
-* Larger elements are created first, layout before the widgets place in them.
-* Layout are place in their parents as soon as they are created, and then widgets are place in the layouts as soon as the widgets are created.
+* Larger elements are created first, layouts before the widgets place in them.
+* Layouts are place in their parents as soon as they are created, and then widgets are place in the layouts as soon as the widgets are created.
 * Generic local variables are used over instance variables.  If you look at the code you will see that this makes code between the different rows more identical, making copy and paste work well.  All widgets are locally named widget, and the active layout is usually called layout.
 * In much code the assignment of widget to an instance variable as self.lable3 = widget is not even needed and in fact the assignment of buttons to instance variables is not needed in this example ( to see this you would need the full example, the code may be in the repo .... )
 
 # Other
+We think of the windows as being layout from left to right and then down the window just the way you read a page.
+This give a linear flow to the layout and this is reflected in the code, from left to right and down the source code.
+
+The refactoring above make it relatively easy to move an element on the page just by cutting and pasting it to a new position in the code.
+The style above makes it relatively
+When code would have several layout active at the same time we often move some of the code to a new method where confusing variables are now out of scope.  This makes generic names like layout and widget work without conflict.  
+
+Some code uses models and views, often several different ones on the same window widget.  In that case the code for manipulating a model or view is put in a method and a generic local variable is assigned to the model or view for the rest of the method.
+
+<pre>
+view = self.picture_view
+......
+</pre>
+The same style may also be used with other Python objects which are mutable and often acted on using their own methods.
+
+
+ 
 
