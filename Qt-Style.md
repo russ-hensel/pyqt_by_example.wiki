@@ -97,4 +97,8 @@ row_layout.addWidget( widget )
 
 So how is this different:
 * Larger elements are created first, layout before the widgets place in them.
+* Layout are place in their parents as soon as they are created, and then widgets are place in the layouts as soon as the widgets are created.
+* Generic local variables are used over instance variables.  If you look at the code you will see that this makes code between the different rows more identical, making copy and paste work well.  All widgets are locally named widget, and the active layout is usually called layout.
+* In much code the assignment of widget to an instance variable as self.lable3 = widget is not even needed and in fact the assignment of buttons to instance variables is not needed in this example ( to see this you would need the full example, the code may be in the repo .... )
+
 
