@@ -1,6 +1,9 @@
 # Designer
 We do not use designer, composer or other layout languages, just Qt in Python.  So there is just one language to know: Python.  Others may prefer to use additional tools, but they are not used in this app ( at least so far ).
 
+# QT Version
+We us a library call qtpy which is a compatibility layere that lets the underlying Qt code be Qt5, or Qt6 or Pyside.....
+ 
 # Chat
 The style of QT programming here seems to differ quite a bit from what I get from a Chat Bot.  I assume this is modeled on most code that it has read.
 For example:
@@ -43,8 +46,6 @@ main_layout.addLayout(row3)
 
 We would refactor the code to:
 <pre>
- 
-
 # ---- Main layout
 main_layout = QVBoxLayout()
 main_layout.setSpacing(12)
@@ -101,4 +102,5 @@ So how is this different:
 * Generic local variables are used over instance variables.  If you look at the code you will see that this makes code between the different rows more identical, making copy and paste work well.  All widgets are locally named widget, and the active layout is usually called layout.
 * In much code the assignment of widget to an instance variable as self.lable3 = widget is not even needed and in fact the assignment of buttons to instance variables is not needed in this example ( to see this you would need the full example, the code may be in the repo .... )
 
+# Other
 
