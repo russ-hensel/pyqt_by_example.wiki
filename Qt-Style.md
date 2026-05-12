@@ -1,0 +1,40 @@
+The style of QT programming here seems to differ quite a bit from what I get from a Chat Bot.
+For example:
+Claude, using python and qt6, could you give me a qt6 widget as a window with 3 qpushbuttons alternating with 3 qlablewidgets
+layout these on 3 lines. Do not use loops, just basic straight line code.
+
+Claud wrote a short app, part of which was this:
+ 
+ 
+
+
+<pre>
+# --- Row 1 ---
+self.button1 = QPushButton("Button 1")
+self.label1  = QLabel("Label 1")
+self.label1.setAlignment(Qt.AlignmentFlag.AlignVCenter | Qt.AlignmentFlag.AlignLeft)
+self.button1.clicked.connect(self.on_button1_clicked)
+
+row1 = QHBoxLayout()
+row1.addWidget(self.button1)
+row1.addWidget(self.label1)
+
+# --- Row 2 ---
+self.button2 = QPushButton("Button 2")
+self.label2  = QLabel("Label 2")
+self.label2.setAlignment(Qt.AlignmentFlag.AlignVCenter | Qt.AlignmentFlag.AlignLeft)
+self.button2.clicked.connect(self.on_button2_clicked)
+
+row2 = QHBoxLayout()
+row2.addWidget(self.button2)
+row2.addWidget(self.label2)
+
+............ skip some code ......
+
+# --- Main layout ---
+main_layout = QVBoxLayout()
+main_layout.addLayout(row1)
+main_layout.addLayout(row2)
+main_layout.addLayout(row3)
+
+</pre>
