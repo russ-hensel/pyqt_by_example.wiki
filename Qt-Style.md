@@ -1,12 +1,14 @@
-The style of QT programming here seems to differ quite a bit from what I get from a Chat Bot.
+# Designer
+We do not use designer, composer or other layout languages, just Qt in Python.  So there is just one language to know: Python.  Others may prefer to use additional tools, but they are not used in this app ( at least so far ).
+
+# Chat
+The style of QT programming here seems to differ quite a bit from what I get from a Chat Bot.  I assume this is modeled on most code that it has read.
 For example:
 Claude, using python and qt6, could you give me a qt6 widget as a window with 3 qpushbuttons alternating with 3 qlablewidgets
 layout these on 3 lines. Do not use loops, just basic straight line code.
 
 Claud wrote a short app, part of which was this:
  
- 
-
 
 <pre>
 # --- Row 1 ---
