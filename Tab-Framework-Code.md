@@ -12,7 +12,7 @@ Typically the code has the following sections.methods ( and optionally more )
 # ---- tof
 </pre>
 This is a comment that causes Spyder to list tof = top of file in its code outline, a great feature for quick code navigation,
-use it turn on the outline.  There are several others for useful navigation of the code
+to use it turn on the outline in Spyder.  There are several other comment of the type # ---- for useful navigation of the code.  This outline comment is a great Spyder feature.
 
 <pre>
 """
