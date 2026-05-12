@@ -5,12 +5,12 @@ some point much of this may change is we convert to using some auto formatting t
 such as black, and outside contributors who produce there own tabs will not be forced
 to use the same formatting and style as Russ.
 
-[[Qt Style]]
-[[Non Pep 8 Style]]
-[[Parameters]]
-[[Globals are Bad or Not]]
-[[Tab Guidelines]]
-[[Spyder]]
+* [[Qt Style]]
+* [[Non Pep 8 Style]]
+* [[Parameters]]
+* [[Globals are Bad or Not]]
+* [[Tab Guidelines]]
+* [[Spyder]]
 
 
 
