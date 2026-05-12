@@ -58,7 +58,7 @@ In the application there is a set of tabs for you to open.  Each tab has some th
 * [[Fitz Book]] many tabs in app, document ion wip
 
 # Hows This App Works Internals  
-* [[Style Guide]]
+* [[StyleGuide]]
 * [[Pyqt_By_Example Design]]
 * [[Design of TabBase]]
 * [[Tab Framework Code]]
