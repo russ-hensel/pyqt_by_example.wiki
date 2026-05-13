@@ -28,3 +28,5 @@ Why:
 * may be more readable
 * if local is used multiple times actually speeds code ( does no slow down )
 * typos are caught in locals but not instance var.
+
+
