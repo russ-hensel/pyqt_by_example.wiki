@@ -4,7 +4,14 @@ We do not use designer, composer or other layout languages, just Qt in Python.  
 # QT Version
 We us a library call qtpy which is a compatibility layer that lets the underlying Qt code be Qt5, or Qt6 or Pyside.....
  
-# Chat
+# Text Case
+
+Qt uses C conventions, method names are in Camel case ours are in Snake Case, the Python convention.  We find this useful because it helps distinguish between native Qt cod and ours
+
+
+
+# Chat Style vs Ours -- Code Order and Variable Use
+
 The style of QT programming here seems to differ quite a bit from what I get from a Chat Bot.  I assume this is modeled on most code that it has read.
 For example:
 Claude, using python and qt6, could you give me a qt6 widget as a window with 3 qpushbuttons alternating with 3 qlablewidgets
