@@ -1,0 +1,52 @@
+The following widgets have at least some example code, find the code by using the widget name in the search tool.
+The search tool also supports search by the widget component word, as "model" "view" "edit" .....
+At last check there were about 50 widgets in this list.
+
+* QAbstractListModel
+* QAbstractTableModel
+* QCheckBox
+* QComboBox
+* QComboBox
+* QCoreApplication
+* QDateEdit
+* QDateTimeEdit
+* QDial
+* QDialog
+* QFileDialog
+* QFileDialog
+* QFileSystemModel
+* QFontComboBox
+* QFormLayout
+* QGridLayout
+* QGroupBox
+* QHBoxLayout
+* QIcon
+* QLabel
+* QLineEdit
+* QListView
+* QListWidget
+* QMenu
+* QMessageBox
+* QPixmap
+* QPushButton
+* QRadioButton
+* QsciScintilla
+* QsciScintilla
+* QSortFilterProxyModel
+* QSpacerItem
+* QSpinBox
+* QSqlQuery
+* QSqlQueryModel
+* QSqlRelationalTableModel
+* QSqlTableModel
+* QTableWidget
+* QTableView
+* QTableWidget
+* QTextEdit
+* QThread
+* QTimer
+* QToolBar
+* QToolTip
+* QMessageBox
+* QVBoxLayout
+* QWidget
