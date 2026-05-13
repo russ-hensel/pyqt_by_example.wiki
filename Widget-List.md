@@ -6,13 +6,11 @@ At last check there were about 50 widgets in this list.
 * QAbstractTableModel
 * QCheckBox
 * QComboBox
-* QComboBox
 * QCoreApplication
 * QDateEdit
 * QDateTimeEdit
 * QDial
 * QDialog
-* QFileDialog
 * QFileDialog
 * QFileSystemModel
 * QFontComboBox
@@ -30,7 +28,6 @@ At last check there were about 50 widgets in this list.
 * QPixmap
 * QPushButton
 * QRadioButton
-* QsciScintilla
 * QsciScintilla
 * QSortFilterProxyModel
 * QSpacerItem
