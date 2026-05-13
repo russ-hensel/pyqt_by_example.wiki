@@ -1,0 +1,1 @@
+Yes I have read and understood Pep8.  I use some of the ideas.  But I like the way I format and until there lots more contributors I will format the modules I have created the way I like.  If you start a module, format it the way you like, but do not change preexisting code from the style found in our source.
