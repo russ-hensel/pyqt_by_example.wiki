@@ -8,7 +8,7 @@ to use the same formatting and style as Russ.
 * [[Qt Style]]
 * [[Non Pep 8 Style]]
 * [[Parameters]]
-* [[Querks]]
+* [[Quirks]]
 * [[Globals are Bad or Not]]
 * [[Tab Guidelines]]
 * [[Spyder]]
