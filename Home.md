@@ -1,4 +1,4 @@
-We are in the process of copying from the qt5_by_example wiki, and will update for pyqt which is compatible with qt5 qt6 and pyside.
+This project consists of a large body of QT code using pyqt which is compatible with qt5 qt6 and pyside.  It replaces an older project found at:  https://github.com/russ-hensel/qt5_by_example and which will be deleted soon.
 
 Before continuing with this page you may want to see:
 
