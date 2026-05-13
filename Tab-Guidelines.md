@@ -1,0 +1,1 @@
+Base your code as much a practical as the code already present.  For many tabs the code in https://github.com/russ-hensel/pyqt_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py may be our best model code.
