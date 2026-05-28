@@ -1,7 +1,7 @@
 Some quirks of the coding style
 
 # adjust_path.py
-I use this module to change my path because of the way source is laid out on my machines.  It normally will have no effect on you.  Feel free to empty the file if you do not like its contents
+I use this module to change my path because of the way source is laid out on my machines.  It normally will have no effect on you.  Feel free to empty the file or make any other change on your own machine if you do not like its repo contents.
 
 # if __name__ == "__main__": usage
 At the top of most files.  In development running of most file will result in the whole app being run by means of main.py  This means you do not have to navigate to main.py to run.
@@ -42,6 +42,27 @@ May be used to prevent name collisions: a_str not str for a variable
 
 I normally use ix for the numerical index in a loop.  If looping over a list of names, I might use "i_name in names" with enumerate both of them.
 
-# Code to revistit
+# comments beginning with "# ---- something"
+This creates an outline heading in Spyder. It is great for code navigation. # ---- tof for top of file # ---- eof for end of file.
+
+# Long Modules
+This seems to come, in part, with QT programming, but these long modules often come with multiple classes that are all loaded at the same time Separate classes gives name space isolation. The outline comments in Spyder make navigation easy.  I have not yet found a reason to break them up.
+
+# Doc Strings say "What it Says... "
+Use to keep code style tools quite and used when I think the method name, arguments, and code are self explanatory enough.
+
+# No typing
+Have not seen the cost benefit being favorable.  My try letting simulated intelligence take a try at it.  If the cost were low enough I would do it.
+
+# No Tests
+I just have not figured out how to do it especially since so many things happen primarily in the GUI.
+
+
+
+
+
+
+
+# Code to re-vistit
 * !! marks code that "must" be revisited.
 * ?? marks questions to think about when we have time
