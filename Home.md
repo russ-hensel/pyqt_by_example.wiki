@@ -66,7 +66,8 @@ In the application there is a set of tabs for you to open.  Each tab has some th
 * [[Code Like Real Python]] 
 * [[Code Descended from TabReBase]]  
 * [[Code Descended from TabBase]]  
-* [[Preferences]]  
+* [[Preferences]] 
+* [[Development Environment]] 
 
 # Notes for Authors   
 * [[Russ Notes]]: what it says
