@@ -16,7 +16,7 @@ This tab has code inspired by:
 Python and PyQt: Building a GUI Desktop Calculator – Real Python
 https://realpython.com/python-pyqt-gui-calculator/
 
-It is a nice introduction to the whole process of building a simple but complete QT application.
+The Real Python link is a nice introduction to the whole process of building a simple but complete QT application.
 
 It also includes information on installing QT.
 
