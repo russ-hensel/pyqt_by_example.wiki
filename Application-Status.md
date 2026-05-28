@@ -14,7 +14,11 @@ There is lots of code, I think it runs fairly smothly, but there are lots of fla
  
 * This is documentation, and documentation almost always lags
 * We are moving from the QT5 app to this new compatible qt5/6 app and changes are near complete.
-* The app is intended to link automatically to pages in the wiki, some tabs might link to the QT5 version until the code is updated.
+* The app is intended to link automatically to pages in the wiki, 
+** some tabs might link to the QT5 version until the code is updated. ** some go to a place holder tab, 
+** some just go to the wrong page
+** work continues
+
 * Screen shots are a mess, in any case to see what the app looks like: run it.  We will have a few screenshots for an introduction to the app.
 
  
