@@ -1,7 +1,7 @@
 Some quirks of the coding style
 
 # adjust_path.py
-I use this module to change my path because of the way source is laid out on my machines.  It normally will have no effect on you.  Feel free to empty the file or make any other change on your own machine if you do not like its repo contents.
+I use this module to change my path because of the way source is laid out on my machines.  It also make some modules in sub-directories loadable with just their module name.  Probably best to keep it of only modify with care 
 
 # if __name__ == "__main__": usage
 At the top of most files.  In development running of most file will result in the whole app being run by means of main.py  This means you do not have to navigate to main.py to run.
