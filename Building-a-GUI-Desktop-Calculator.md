@@ -29,6 +29,8 @@ pyqt_by_example/tabs/real_python/tab_q_real_python_1.py at main · russ-hensel/p
 https://github.com/russ-hensel/pyqt_by_example/blob/main/tabs/real_python/tab_q_real_python_1.py
 
 ## ScreenShot
-( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough -- running the application is the best way to see the screen )
-
+Keeping screenshots up to date is a task that still eludes us, Running the application is the best way to see the window.
+<!-- This text is hidden and won't appear in the rendered wiki 
 <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/wat-inspector.png" width="50%"  >
+
+-->
