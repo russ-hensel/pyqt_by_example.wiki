@@ -14,7 +14,7 @@ THIS IS JUST A COPY OF OTHER DOC, WILL EDIT FOR THIS
 QSqlRelationalTableModel is a non-visual widget ( some authors may not call a non-visual element a widget, but we do ) that facilitates the use
 of SQL to query, define, add, delete and update elements in an SQL database. To make it visual it is often pared with QTableView as it is in this example.  Making it updateable was a fairly long journey but this example finally does it.  Not everything see on the QTableView is updateable only one table in this case .....  
 
-The tab is   and it is a partial reference for QSqlRelationalTableModel.
+The tab is .....  and it is a partial reference for QSqlRelationalTableModel.
 For more detail read the code or show it to an AI.
 
 Included are...... ( or planned )
