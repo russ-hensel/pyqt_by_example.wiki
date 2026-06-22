@@ -6,6 +6,9 @@ such as black, and outside contributors who produce there own tabs will not be f
 to use the same formatting and style as Russ.
 
 * [[Qt Style]]
+* [[Misc Style]]
+* [[Safety]]
+* [[AI]
 * [[Non Pep 8 Style]]
 * [[Parameters]]
 * [[Quirks]]
