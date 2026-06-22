@@ -60,6 +60,10 @@ I just have not figured out how to do it especially since so many things happen 
 # Linting
 These quirks tend to lead to low scores in linting.  Additionally the Spyder linter seems unable to validate the imports from qtpy.  My adjust_path.py trick also makes imports un-findable by the linter.
 
+# Dead Code
+We slowly move out dead or commented out code.  Some of the commented out code may stay a long time for debugging.  Methods that end in xxx are on their way out.  Methods that end in _old or _bak are also on the way out, but we are not in a hurry.
+
+
 # Code to re-vistit
 * !! marks code that "must" be revisited.
 * ?? marks questions to think about when we have time
