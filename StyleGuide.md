@@ -8,7 +8,7 @@ to use the same formatting and style as Russ.
 * [[Qt Style]]
 * [[Misc Style]]
 * [[Safety]]
-* [[AI]
+* [[AI]]
 * [[Non Pep 8 Style]]
 * [[Parameters]]
 * [[Quirks]]
