@@ -55,13 +55,10 @@ Use to keep code style tools quite and used when I think the method name, argume
 Have not seen the cost benefit being favorable.  My try letting simulated intelligence take a try at it.  If the cost were low enough I would do it.
 
 # No Tests
-I just have not figured out how to do it especially since so many things happen primarily in the GUI.
+I just have not figured out how to do it especially since so many things happen primarily in the GUI.  Not sure there is a favorable cost/benefit.  Want to show me how?
 
-
-
-
-
-
+# Linting
+These quirks tend to lead to low scores in linting.  Additionally the Spyder linter seems unable to validate the imports from qtpy.  My adjust_path.py trick also makes imports un-findable by the linter.
 
 # Code to re-vistit
 * !! marks code that "must" be revisited.
