@@ -3,7 +3,7 @@
 
 - [Introduction](#introduction)
 - [Interactions](#interactions)
-- [AAI](#AAI)
+- [AASI](#AASI)
 - [ScreenShot](#screenshot)
 
 </details>
@@ -57,8 +57,8 @@ the documentation is in the code.  Coverage is not complete, work continues.
 
 You can use the wat-inspect to find out more or dive into the documentation which is all over the web.
 
-## AAI
-Ask a simulated intelligence ( AI )  Sites like ChatGPT do a pretty good job on QT5.  Here is a prompt that we have found useful:
+## AASI
+Ask A Simulated Intelligence ( AI )  Sites like ChatGPT do a pretty good job on QT5.  Here is a prompt that we have found useful:
 
 Suppose you are an experienced Python QT5 developer.  I need help with a QT5 widget, QPushButton.
 I would like to modify the widget so that ..( the background color is red )...  Can you give me the code that will do that, please
