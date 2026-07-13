@@ -5,4 +5,5 @@ Yes we use AI, more as time goes by.  Our philosophy is that unless otherwise di
 Tools used so far
 
 * AI's on the web
-* Cursor
+* Cursor - but dropped subscription for Claude
+* Claude Code
