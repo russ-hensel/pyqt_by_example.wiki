@@ -48,8 +48,7 @@ In the application there is a set of tabs for you to open.  Each tab has some th
 * [[Other Code of Interest ]] tabs below will be moved in time to this topic 
     * [[Matplotlib Integration]]
     * [[What We Know About Progress Dialogs]]
-    * [[Parsing JSON]] with QT
-    * [[Generating JSON]] with QT
+
 
 ## Code Like Real Python   
 <!-- * [[Code Like Real Python]]    This text is hidden and won't appear in the rendered wiki -->
