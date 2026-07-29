@@ -27,12 +27,12 @@ This app is about code compatible with both QT5 ( which is nearing end of life )
 In the application there is a set of tabs for you to open.  Each tab has some theme, in some cases the theme is around a number of example widget more or less to show them off, in other cases there may be only 1 or 2 widgets and the tab is meant to be a fairly detailed reference to those widgets.  Tabs should always have a link to one of this wiki's pages.  Many wiki pages are best read when also running the app.  The wiki does not contain much code, the code is in the app.  Some of this is explained in the links just below especially [[Using QT Example App]] [[Using QT Example Tabs]].
 
 # Tutorial  
+* [[Installing QT Example App]] -- that is this app
 * [[Installing QT for Python]]
-* [[Creating A Minimal Application]]
-* [[Minimal Application with Just a Button]]
+* [[Creating A Minimal Application]]  -- not run inside the main app
+* [[Minimal Application with Just a Button]]  -- not run inside the main app
 * [[Other References]]
-* [[Installing QT Example App]]
-* [[Using QT Example App]]
+* [[Using QT Example App]]  -- now we are to the meat of the application 
 * [[Using QT Example Tabs]]
 * [[How to Use the Wat Inspector]]
 
