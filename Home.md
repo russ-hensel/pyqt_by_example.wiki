@@ -6,6 +6,7 @@ Before continuing with this page you may want to see:
 * [[Compatible Qt]]
 * [[Application Status]]
 * [[Widget List]]
+* [[ScreenShots]]
 
 Welcome to the pyqt_by_example wiki!  --- We now alpha, stay if you feel a bit adventurous otherwise come back a bit later.  In any case this is an application/book for Python QT developers, if you
 are one read on. 
