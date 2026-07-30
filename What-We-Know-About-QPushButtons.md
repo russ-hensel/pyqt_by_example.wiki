@@ -66,9 +66,7 @@ include a version that makes the change at create time, and another that makes t
 widget is created.  Please include error checking code, if applicable.
  
 ## Screenshot 
-( May be a bit out of date, these are a pain to keep up.  We will not include for other tabs, just run the application )
-  
-![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
+[[ScreenShots]]
 
 
 
