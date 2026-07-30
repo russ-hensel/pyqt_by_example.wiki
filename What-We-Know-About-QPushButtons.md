@@ -60,7 +60,7 @@ You can use the wat-inspect to find out more or dive into the documentation whic
 ## AASI
 Ask A Simulated Intelligence ( AI )  Sites like ChatGPT do a pretty good job on QT.  Here is a prompt that we have found useful:
 
-Suppose you are an experienced Python QT5 developer.  I need help with a QT widget, QPushButton.
+Suppose you are an experienced Python QT developer.  I need help with a QT widget, QPushButton.
 I would like to modify the widget so that ..( the background color is red )...  Can you give me the code that will do that, please
 include a version that makes the change at create time, and another that makes the modification after the
 widget is created.  Please include error checking code, if applicable.
