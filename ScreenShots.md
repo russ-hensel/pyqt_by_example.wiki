@@ -1,10 +1,26 @@
-Generally we do not include screenshots in the wiki, it is best to just run the application.  But if you do not have the application here are
-a few screenshots for you.
+<details>
+<summary>Table of Contents</summary>
 
-The Main Tab, were you find the tab you want code for:
+- [Introduction](#introduction)
+- [Main Tab](#maintab)
+- [QPushButton](#QPushButton)
+- [WatInspector](#WatInspector)
+ 
 
- <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/ScreenshotMainTab.png" alt="Sample image" style="width:50%; height:auto;">
+</details>
 
-The tab for QPushButton: <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/ScreenshotPushButton.png" alt="Sample image" style="width:50%; height:auto;">
+## Introduction
 
-The tab for the WatInspector: <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/wat-inspector.png" alt="Sample image" style="width:50%; height:auto;">
+Generally we do not include screenshots in the wiki, it is best to just run the application.  The application is fairly dynamic, the GUI may be even better than these screenshots.But if you do not have the application here are a few screenshots for you.
+
+## MainTab
+
+The Main Tab, this were you search for/find the tab you want code for:
+
+## QPushButton
+ <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/ScreenshotMainTab.png" alt="MainTab screenshot" style="width:50%; height:auto;">
+
+The tab for QPushButton: <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/ScreenshotPushButton.png" alt="QPushButton screenshot" style="width:50%; height:auto;">
+
+## WatInspector
+The tab for the WatInspector: <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/wat-inspector.png" alt="WatInspector screenshot" style="width:50%; height:auto;">
