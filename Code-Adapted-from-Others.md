@@ -2,4 +2,5 @@ We have experimented with adapting code that others have created.  Here is a ref
 
 * [[Code Like Real Python]]
 * [[Fitz Book]]
+* [[Pythonguis Examples]]
 * ...
