@@ -8,7 +8,7 @@ To find an example in this repo you need to navigate its directory tree.
 
 So we thought it might be fun to implement versions of the code here.  We have just done a few.
 
-You can find them with the key word pythonguis
+You can find them with the key word **pythonguis**
 
 Our examples have been quickly converted and they are not things of beauty.  More work would be beneficial.  But they work.
 
