@@ -50,6 +50,8 @@ In the application there is a set of tabs for you to open.  Each tab has some th
     * [[Matplotlib Integration]]
     * [[What We Know About Progress Dialogs]]
 
+## Adapted Code
+* [[Code Adapted from Others]] including the two below
 
 ## Code Like Real Python   
 <!-- * [[Code Like Real Python]]    This text is hidden and won't appear in the rendered wiki -->
@@ -57,6 +59,8 @@ In the application there is a set of tabs for you to open.  Each tab has some th
 
 ## Code Based On Books  
 * [[Fitz Book]] many tabs in app, document ion wip
+
+
 
 # Hows This App Works Internals  
 * [[StyleGuide]]
