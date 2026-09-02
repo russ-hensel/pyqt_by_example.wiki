@@ -12,7 +12,7 @@
 * [[What We Know About QBoxLayout]]
 * [[Just a Button]]
 * [[Documentation Not Written]] 
-* [[ ]] 
+* [[Code Adapted from Others]] 
 * [[ ]] 
 * [[ ]] 
 
