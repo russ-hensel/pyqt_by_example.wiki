@@ -8,3 +8,5 @@ A reference tab for this code is
 We do not want to infringe on Real Python, so we will be in contact with them to get their feedback.
 
 [[Building a GUI Desktop Calculator]]
+
+for more adapted code see [[Code Adapted from Others]]
