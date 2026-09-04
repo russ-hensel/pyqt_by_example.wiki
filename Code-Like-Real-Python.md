@@ -9,4 +9,6 @@ We do not want to infringe on Real Python, so we will be in contact with them to
 
 [[Building a GUI Desktop Calculator]]
 
+find all Real Python examples with key words Real Python
+
 for more adapted code see [[Code Adapted from Others]]
