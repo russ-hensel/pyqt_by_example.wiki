@@ -14,6 +14,8 @@ Our examples have been quickly converted and they are not things of beauty.  Mor
 
 In some cases the examples require a main window, so the code pops up a new one.
 
+find allPythonguis examples with key word Pythonguis
+
 See also: [[Code Adapted from Others]]
 
 
