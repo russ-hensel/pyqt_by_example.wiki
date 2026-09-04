@@ -4,6 +4,7 @@ eyllanesc/QtExamples: Translations of the official Qt examples into PyQt5 (also 
 https://github.com/eyllanesc/QtExamples
 
 
-find with key word eyllanesc
+find all examples eyllanesc from with the key word eyllanesc
+ 
 
 for more adapted code see [[Code Adapted from Others]]
