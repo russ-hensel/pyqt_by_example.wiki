@@ -17,3 +17,7 @@ Using it we have created some tabs that have similar or inspired content:
 * [[Fitz 7.Widgets widgets_list.py]]
 
 ... lots more in the app awaiting documentation 
+
+
+for more adapted code see [[Code Adapted from Others]]
+
