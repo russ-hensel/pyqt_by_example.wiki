@@ -15,3 +15,5 @@ put the file for the documentation on my computer -- not the wiki -- in a file c
 
 what_claude_knows.txt
 
+[[Example What Claude Knows]]
+
