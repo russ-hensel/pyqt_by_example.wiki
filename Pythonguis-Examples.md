@@ -1,6 +1,6 @@
 # Examples from another Repo
 
-At https://github.com/pythonguis/pythonguis-examplesthere is:
+At https://github.com/pythonguis/pythonguis-examples there is:
 
 A repository that contains 100s of GUI examples written in Python. From complete working applications to reusable widgets snippets, these examples can be freely re-used, re-mixed and tweaked to build your own Python GUI applications.
 
