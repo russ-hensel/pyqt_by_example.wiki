@@ -1,3 +1,7 @@
+This is a prompt to generate what we know about x type wiki entries.  This is better than
+nothing, but human editing would be a plus.  Try it 
+
+
 I would like you to look at the code at
 
 https://github.com/russ-hensel/pyqt_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
