@@ -1,0 +1,1 @@
+Just some misc. widgets, not sure worth more wiki effort.  WYSWIG for this one.
