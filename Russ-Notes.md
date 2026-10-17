@@ -13,7 +13,7 @@
 * [[Just a Button]]
 * [[Documentation Not Written]] 
 * [[Code Adapted from Others]] 
-* [[ ]] 
+* [[Install from Scratch Using UV]] 
 * [[ ]] 
 
 Hows This App Works ---------  
