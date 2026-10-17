@@ -66,7 +66,7 @@ include a version that makes the change at create time, and another that makes t
 widget is created.  Please include error checking code, if applicable.
  
 ## Screenshots 
-We do not do screenshots for most widgets, but do have a few representative ones at: [[ScreenShots]]
+We do not do screenshots for most widgets ( run the app and get the real thing ), but do have a few representative ones at: [[ScreenShots]]
 
 
 
