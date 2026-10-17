@@ -60,8 +60,4 @@ include a version that makes the change at create time, and another that makes t
 widget is created.  Please include error checking code, if applicable.  
 
 ## Screenshot 
-We are not doing screenshots any more, run the app and get the real thing.
-This link, if it works is to a screenshot of the QPushButton tab.  
-![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
-
-
+We do not do screenshots for most widgets ( run the app and get the real thing ), but do have a few representative ones at: [[ScreenShots]]
