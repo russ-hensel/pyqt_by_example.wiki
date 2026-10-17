@@ -65,8 +65,8 @@ I would like to modify the widget so that ..( the background color is red )...  
 include a version that makes the change at create time, and another that makes the modification after the
 widget is created.  Please include error checking code, if applicable.
  
-## Screenshot 
-[[ScreenShots]]
+## Screenshots 
+We do not do screenshots for most widgets, but do have a few representative ones at: [[ScreenShots]]
 
 
 
