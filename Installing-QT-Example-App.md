@@ -3,14 +3,14 @@ We assume here you have qtpy and an IDE installed  (  [[Installing QT for Python
 
 Download the app, use the zip, clone, or whatever suits your fancy.
 
-Try to run it ( most source code files run the same main method, but pyq_by_example.py or main.py are especially reliable.  Fix missing dependencies ( requirement.txt may help some, but only after it has been added, uv pip install ( uv now what we use ) wat-inspector may be of use. ) 
+Try to run it ( most source code files run the same main method, but pyq_by_example.py or main.py are especially reliable.  Fix missing dependencies ( requirement.txt should help, but it is not in the standard format )  uv pip install ( uv now what we use ).
 
-I will do a separate topic on uv install.
+Soon I will do a separate topic on uv install.
 
-When you have the dependencies install them.  Move on.
+When you have each dependency as a bug install it, move on, soon everything will run.
 
   
 Note  
-* I run in python .12, but I think it runs in .10 and maybe even lower.
+* I used to run in python 3.12, and much of the code will run in lower versions, however all recent work has been done in 3.14 and I have not been testing in lower versions.  Feedback is welcome.
 * A few tabs may require QT6
 * I will help anyone motivated to run this.
