@@ -1,3 +1,14 @@
+<details>
+<summary>Table of Contents</summary>
+
+- [Introduction](#introduction)
+- [Interactions](#interactions)
+- [AASI](#AASI)
+- [ScreenShot](#screenshot)
+
+</details>
+
+## Introduction
   
 A text edit or QTextEdit is a more or less rectangular area on a GUI that typically:
 
@@ -30,9 +41,9 @@ The code for the tab is:  .....
  but is better viewed
 in your own IDE.
 
-
+## Interactions
 Interaction to try on this tab:
-
+ 
  * enter and edit text
  * hover look for tool tips
  * poke around -- do not forget to look at the gui 
@@ -42,6 +53,16 @@ the documentation is in the code.  Coverage is not complete, work continues.
 
 You can use the wat-inspect to find out more or dive into the documentation which is all over the web.
  
+## AASI
+Ask A Simulated Intelligence ( AI )  Sites like ChatGPT do a pretty good job on QT.  Here is a prompt that we have found useful:
+
+Suppose you are an experienced Python QT developer.  I need help with a QT widget, QPushButton.
+I would like to modify the widget so that ..( the background color is red )...  Can you give me the code that will do that, please
+include a version that makes the change at create time, and another that makes the modification after the
+widget is created.  Please include error checking code, if applicable.
+ 
+## Screenshots 
+We do not do screenshots for most widgets, but do have a few representative ones at: [[ScreenShots]]
   
 
 
