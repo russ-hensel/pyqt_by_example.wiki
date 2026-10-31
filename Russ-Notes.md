@@ -1,4 +1,5 @@
 * [[Who This Book is For]]  
+* [[Adding a Module]]  
 * [[What This Book Is]]  
 * [[How to Use this Book]] 
 * [[StyleGuide]] 
