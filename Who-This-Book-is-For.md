@@ -3,13 +3,14 @@
 
 - [Introduction](#introduction)
 - [Student of QT](#student-of-qt)
-- [Teacher of QT](#teacher-of_qt)
+- [Teacher of QT](#teacher-of-qt)
 - [Source of Code](#source-of-code)
 - [Test Bed for Code](#test-bed-for-code)
 - [Notes](#notes)
 </details>
 
 ## Introduction
+We think this is a cool application, is it for you? Read on.
 
 ## Student of QT
 This book/application is for the motivated self learner who already knows their way around Python and
@@ -32,10 +33,6 @@ As much as possible the code should be cut and paste ready -- good names, error 
 
 ## Test Bed for Code
 It is easy to cook up your own module, add it to the app and test your own ideas.  All work in just one module ( mostly, unless you want more ).  Try it out, get it working, copy into your own code.  Perhaps even contribute to the project.
-
-
-
-
 
 ## Notes
 
