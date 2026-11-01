@@ -10,6 +10,15 @@ There is lots of code, I think it runs fairly smothly, but there are lots of fla
 * There are on the order of 40 tabs, but coverage of qt is still very incomplete.  Qt is big.
 * Code comments ( which you are supposed to read ) are in fair to good shape.
 
+# Recent Additions
+* Scale Slider with QSlider
+* Range Slider with QRangeSlider
+* QTreeView
+
+# In Process
+* Spell Checking in QTextEdit and QPlainTextEdit
+* Display of video *.mp4 files
+
 # The wiki/book
  
 * This is documentation, and documentation almost always lags
