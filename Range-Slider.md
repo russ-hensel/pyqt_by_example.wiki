@@ -1,0 +1,1 @@
+one of many pages waiting to be written ask a simulated intelligence they are pretty good at this sort of thing, or write it yourself.
