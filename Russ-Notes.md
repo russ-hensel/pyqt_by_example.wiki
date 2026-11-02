@@ -9,6 +9,7 @@
 * [[TemplatePage]] 
 * [[Markdown CS TOC Manual]] 
 * [[Markdown CS TOC HTML]]    
+* [[Invitation]]   
 * [[Find/Run/Read/etc]]    
 * [[What We Know About QBoxLayout]]
 * [[Just a Button]]
