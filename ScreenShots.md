@@ -17,10 +17,12 @@ Generally we do not include screenshots in the wiki, it is best to just run the 
 
 The Main Tab, this were you search for/find the tab you want code for:
 
-## QPushButton
  <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/ScreenshotMainTab.png" alt="MainTab screenshot" style="width:50%; height:auto;">
+
+## QPushButton
 
 The tab for QPushButton: <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/ScreenshotPushButton.png" alt="QPushButton screenshot" style="width:50%; height:auto;">
 
 ## WatInspector
+
 The tab for the WatInspector: <img src="https://github.com/russ-hensel/pyqt_by_example/blob/main/misc/wat-inspector.png" alt="WatInspector screenshot" style="width:50%; height:auto;">
