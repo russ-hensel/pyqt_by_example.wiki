@@ -1,12 +1,11 @@
-I am trying to drum up so interest in this project so I have sent links to this page to selected people.  If you are one of these please read on just a bit.
+I am trying to drum up some additional interest in this project so I have sent links to this page to a few selected people.  If you are one of these please read on just a bit.
 
 The project is an open source Python QT instructional/educational application.  If this area does
 not interest you, stop reading, and hopefully find something that does interest you.
 
-If you have some interest read on a bit or vistit the project at:
+If you have some interest read on a bit and/or vist the project at:
 
-russ-hensel/pyqt_by_example: Python example code for demo, instruction, cut-paste using qt5 qt6 pyside compatibility.
->>Url   https://github.com/russ-hensel/pyqt_by_example
+https://github.com/russ-hensel/pyqt_by_example
 
 The target audience is:
 
