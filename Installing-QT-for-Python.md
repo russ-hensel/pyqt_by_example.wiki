@@ -16,12 +16,8 @@ Our requirements.txt is just text, do not use to install.  In fact you are not i
     * Run `main.py`
 
 
-
-This is what we used to know when we used anaconda:
-
-
 ============== old version follows ================
-
+This is what we used to know when we used anaconda:
 
 Actually we do not know much about installing qt5 but we do know how we
 got qt5 on our systems. 
@@ -36,10 +32,8 @@ Its virtual environment support is first class.  It is very fast
 
 If you find something that works well for you please add it to this page.
 
- 
  * Related Tabs: 
     * [[Building a GUI Desktop Calculator]]  
-
 
 Contributions from others:
      help us out here 
